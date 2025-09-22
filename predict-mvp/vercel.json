@@ -1,0 +1,8 @@
+{
+  "crons": [
+    { "path": "/api/cron/tick", "schedule": "*/5 * * * *" },
+    { "path": "/api/agent/mm", "schedule": "*/1 * * * *" },
+    { "path": "/api/resolve", "schedule": "*/1 * * * *" }
+  ]
+}
+
